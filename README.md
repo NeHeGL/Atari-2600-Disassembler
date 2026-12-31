@@ -14,6 +14,10 @@ My attempt at an advanced, intelligent disassembler for Atari 2600 ROMs. Uses co
 
 ## What's New
 
+### v2.0.1
+
+- **Fixed:** running it without a ROM file now shows the help instead of crashing.
+
 ### v2.0.0
 
 - **Added:** build scripts for Linux (`build_linux.sh`) and macOS (`build_mac.sh`). Windows is tested most; macOS is untested. The download is for Windows.

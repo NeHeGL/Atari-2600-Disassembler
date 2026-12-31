@@ -1832,6 +1832,9 @@ if __name__ == '__main__':
     parser.add_argument('--show-operations', action='store_true', help='Show operation descriptions (A = A + M, etc.)')
     
     args = parser.parse_args()
+    if not args.rom:
+        parser.print_help()
+        return
     
     # Auto-generate output filename if not specified
     if args.output:
