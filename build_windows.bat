@@ -1,5 +1,5 @@
 @echo off
-rem build.bat - builds the Release version of Atari 2600 Disassembler: dist\NeHe-Atari2600-Disassembler.exe
+rem build_windows.bat - builds the Release version of Atari 2600 Disassembler: dist\NeHe-Atari2600-Disassembler.exe
 rem Uses Python 3.11 or newer from the PATH (offers to install Python with winget when it is missing).
 rem The GitHub "Release" workflow runs this same script, then zips the .exe with README.md and app_image.jpg.
 setlocal
@@ -39,7 +39,7 @@ echo Installing the build requirements...
 if errorlevel 1 goto :fail
 
 echo Building dist\NeHe-Atari2600-Disassembler.exe...
-"%PY%" -m PyInstaller --onefile --console --name "NeHe-Atari2600-Disassembler" --icon icon.ico disassembler.py --noconfirm --clean
+"%PY%" -m PyInstaller "NeHe-Atari2600-Disassembler.spec" --noconfirm --clean
 if errorlevel 1 goto :fail
 
 echo.

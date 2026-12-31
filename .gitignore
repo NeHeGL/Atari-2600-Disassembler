@@ -41,3 +41,6 @@ desktop.ini
 
 # Assembly sources stay local, wherever they are saved
 *.asm
+.venv-unix/
+# the one build recipe used on every system
+!NeHe-Atari2600-Disassembler.spec
