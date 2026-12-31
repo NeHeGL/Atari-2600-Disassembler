@@ -10,6 +10,14 @@ My attempt at an advanced, intelligent disassembler for Atari 2600 ROMs. Uses co
 
 ---
 
+## What's New
+
+### v2.0.0
+
+- **Added:** build scripts for Linux (`build_linux.sh`) and macOS (`build_mac.sh`). Windows is tested most; macOS is untested. The download is for Windows.
+- The Windows build script is now `build_windows.bat` (was `build.bat`).
+- No changes to the program itself on Windows.
+
 ## A Personal Note
 
 This was a fun side project — something I'd always wanted to try building from scratch. Writing your own disassembler is a surprisingly deep rabbit hole, and a great way to really understand what's happening inside a classic ROM.
