@@ -16,6 +16,7 @@ Created by Jeff Molofee (NeHe) 2026
 """
 
 import os
+import sys
 from typing import Dict, Set, List, Tuple, Optional
 
 # Import from consolidated modules
@@ -1834,7 +1835,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if not args.rom:
         parser.print_help()
-        return
+        sys.exit(1)
     
     # Auto-generate output filename if not specified
     if args.output:
