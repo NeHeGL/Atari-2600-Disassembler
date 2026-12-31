@@ -1,5 +1,7 @@
 # NeHe Atari 2600 Smart Disassembler
 
+**Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, build from source with `build_linux.sh` or `build_mac.sh`. macOS is untested.
+
 My attempt at an advanced, intelligent disassembler for Atari 2600 ROMs. Uses code flow analysis, CPU simulation, and pattern recognition to produce clean, reassemblable 6502 assembly output.
 
 **Created by Jeff Molofee (NeHe) — 2026**
